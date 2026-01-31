@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<title>Happy Birthday Ayesha 🎂</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#080505,#f83e0b,#db3bae);
+    font-family:'Segoe UI', sans-serif;
+    overflow:hidden;
+}
+
+.card{
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    padding:50px 70px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+#toggle{
+    display:none;
+}
+
+label{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+    font-size:20px;
+    border-radius:30px;
+    background:#5963f1;
+    color:rgb(0, 0, 0);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+label:hover{
+    transform:scale(1.1);
+    background:#e73370;
+}
+
+.message{
+    opacity:0;
+    transform:scale(0.5);
+    transition:1s;
+}
+
+#toggle:checked ~ .message{
+    opacity:1;
+    transform:scale(1);
+}
+
+h1{
+    font-size:50px;
+    color:#fff;
+    text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+h2{
+    font-size:28px;
+    color:#fff;
+    margin-top:15px;
+}
+
+.cake{
+    font-size:80px;
+    margin-top:20px;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0);}
+}
+
+.heart{
+    position:absolute;
+    color:#ff4081;
+    font-size:20px;
+    animation:rise 6s linear infinite;
+}
+
+@keyframes rise{
+    from{
+        bottom:-10%;
+        opacity:1;
+    }
+    to{
+        bottom:110%;
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <input type="checkbox" id="toggle">
+    <h1>🎉 Hello my Ayesha 🎉</h1>
+    <label for="toggle">click Now My Wifyy 💝</label>
+
+    <div class="message">
+        <h1>🎂 Happy Birthday Ayesha 🎂</h1>
+        <h2>sorry jan ya late ho gya pending thaa 💖</h2>
+        <div class="cake">🎂</div>
+    </div>
+</div>
+
+<div class="heart" style="left:10%;animation-delay:0s;">💖</div>
+<div class="heart" style="left:30%;animation-delay:2s;">💗</div>
+<div class="heart" style="left:50%;animation-delay:1s;">💞</div>
+<div class="heart" style="left:70%;animation-delay:3s;">💕</div>
+<div class="heart" style="left:90%;animation-delay:4s;">💓</div>
+</body>
+</html>
